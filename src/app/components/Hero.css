@@ -1,0 +1,58 @@
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  background-image: url('/image.png');
+  background-size: 100% 100%;
+  
+}
+
+
+.hero-text {
+  width: 50%;
+  min-width: 320px;
+  padding: 0;
+  display: flex;
+  padding-left:100px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 300;
+  color: #ffffff;
+  /* pink-500 */
+}
+
+.hero-subtitle {
+  font-size: 3rem;
+  color: #ffffff;
+  font-family: "Pacifico", cursive;
+}
+
+.hero-phrase {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 1rem;
+  max-width: 500px;
+}
+
+.hero-description {
+  display: block;
+  font-size: 1.6em;
+  color: #ffffff;
+  margin-top: 0.5rem;
+}
+
+
+.custom-image-container {
+  width: 50%;
+  display: flex;
+  margin-top: 10px;
+  padding: 30px;
+}
+
+
+
